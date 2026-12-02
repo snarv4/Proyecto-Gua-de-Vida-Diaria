@@ -1,1 +1,1 @@
-# Proyecto-Gu-a-de-Vida-Diaria
+# Proyecto-Guia-de-Vida-Diaria
